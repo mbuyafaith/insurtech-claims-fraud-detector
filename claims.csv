@@ -1,0 +1,11 @@
+ClaimID,PolicyID,Customer,ClaimDate,ClaimAmountKES,ClaimType,Hospital_Garage,DaysAfterPolicy
+CLM001,POL001,Faith Mbuya,2025-02-10,4500,Outpatient,Ruiru Hospital,40
+CLM002,POL002,John Kamau,2025-02-15,85000,Accident,Auto Garage Nairobi,41
+CLM003,POL003,Mary Wanjiru,2025-02-20,25000,Crop Loss,Field - Kiambu,41
+CLM004,POL004,Peter Omondi,2025-01-20,12000,Inpatient,Kisumu Hospital,8
+CLM005,POL005,Grace Achieng,2025-03-01,90000,Life Claim,Nairobi Hospital,45
+CLM006,POL002,John Kamau,2025-03-10,95000,Accident,Auto Garage Nairobi,65
+CLM007,POL006,David Otieno,2025-03-12,180000,Accident,Auto Garage Nairobi,52
+CLM008,POL008,John Kamau,2025-02-20,15000,Outpatient,Ruiru Hospital,15
+CLM009,POL003,Mary Wanjiru,2025-03-15,30000,Crop Loss,Field - Kiambu,65
+CLM010,POL001,Faith Mbuya,2025-03-20,8000,Outpatient,Ruiru Hospital,78
