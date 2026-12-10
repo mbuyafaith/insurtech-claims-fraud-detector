@@ -1,0 +1,9 @@
+PolicyID,Customer,Age,County,Product,PremiumKES,StartDate,Agent,Channel
+POL001,Faith Mbuya,22,Ruiru,Health Micro,500,2025-01-01,Agencify App,Mobile
+POL002,John Kamau,35,Nairobi,Motor,15000,2025-01-05,Jubilee Agent,Branch
+POL003,Mary Wanjiru,28,Kiambu,Crop,2000,2025-01-10,PULA,USSD
+POL004,Peter Omondi,40,Kisumu,Health Micro,500,2025-01-12,Turaco,Mobile
+POL005,Grace Achieng,30,Nairobi,Life,3000,2025-01-15,CarePay,Mobile
+POL006,David Otieno,45,Nairobi,Motor,18000,2025-01-20,Jubilee Agent,Branch
+POL007,Faith Mbuya,22,Ruiru,Crop,1500,2025-02-01,PULA,USSD
+POL008,John Kamau,35,Nairobi,Health Micro,500,2025-02-05,Turaco,Mobile
